@@ -6,7 +6,7 @@ Last verified: 2026-10-24 (America/New_York) for Veteran transcript recovery; ot
 |---|---|---|
 | Veteran Fighter | Public Test 1 Working testing baseline; complete Proposed Revision 2 recovered; A/A.1 attribution unresolved | [Overview](subprojects/veteran-fighter/README.md) · [Status](subprojects/veteran-fighter/STATUS.md) |
 | Bartitsu Rogue | October 5 provisional design; balance/wording review pending | [Overview](subprojects/bartitsu-rogue/README.md) · [Status](subprojects/bartitsu-rogue/STATUS.md) |
-| Horizon Walker 2024 | Playtest 0.2 Working; structured tests pending | [Overview](subprojects/horizon-walker/README.md) · [Status](subprojects/horizon-walker/STATUS.md) |
+| Horizon Walker 2024 | Playtest 0.2 Working; structured tests pending | [Overview](subprojects/horizon-walker/README.md) · [Status](subprojects/horizon-walker/STATUS.md) · [Experiments, Dec 22](subprojects/horizon-walker/experiments/four-drafts-2026-12-22.md) |
 | Hearth & Hazard | Foundation v0.1; foundational decisions open | [Overview](subprojects/hearth-and-hazard/README.md) · [Status](subprojects/hearth-and-hazard/STATUS.md) |
 | Shadowdark homebrew | External project; twelve-class work in open PR #1 | [Overview](subprojects/shadowdark-homebrew/README.md) · [Status](subprojects/shadowdark-homebrew/STATUS.md) |
 | Amadeus Tresendar | Original character sheet recovered; final monster block missing | [Overview](subprojects/amadeus-tresendar/README.md) · [Status](subprojects/amadeus-tresendar/STATUS.md) |

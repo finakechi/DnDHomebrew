@@ -7,6 +7,7 @@
 | HW-003 | Playtest 0.2 sections 4–5 | Independent offense plus explicit 13/17/20 replacements; early limited teleportation | Current Working/proposed implementation |
 | HW-004 | Same sections 5/8/10 | Bounded clue gathering, movement caps, resource competition and area-spell stress tests | Working implementation and proposed test plan; no table results |
 | HW-005 | Four 0.1 attachments and 0.2 file-verification section | Treat numbered 0.1 copies as aliases | Verified archival identity, not a design decision |
+| HW-006 | 2026-12-22 · Direct user request for different drafts and concise visual comparisons, followed by “Yes, make the drafts and the brief” | Explore [Four experimental drafts](experiments/four-drafts-2026-12-22.md) and preserve loose ideas separately | Experimental only. No draft selection, approved mechanics or replacement of 0.2 |
 
 The report's “Decision for 0.2” table describes its author's proposal choices. It does not independently prove Noah explicitly approved each change. Supersession here means 0.2 is the selected working reference; old alternatives remain preserved.
 

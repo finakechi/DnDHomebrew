@@ -1,6 +1,6 @@
 # Horizon Walker 2024 status
 
-Last verified: 2026-10-23 (America/New_York).
+Working reference and experimental status checked 2026-12-22 (America/New_York).
 
 **Stage:** complete working redesign ready for structured review/testing; no actual table validation recovered.
 
@@ -17,6 +17,10 @@ Last verified: 2026-10-23 (America/New_York).
 **Sources:** [current design](CURRENT_DESIGN.md), [0.2 report](versions/playtest-0.2-2026-10-15.md), [decisions](DECISIONS.md), [history](HISTORY.md), C-006/C-007.
 
 **Outdated:** V1.0, 0.1, its editorial rendition and the earlier cleaned subclass are comparison/history sources. Four 0.1 attachments are byte-identical; suffixes do not represent separate revisions. Original paid Xanathar's chapter access was not established.
+
+## Parallel review · 2026-12-22
+
+[Four experimental drafts](experiments/four-drafts-2026-12-22.md) explore personal movement, spell choice, rescue and shared travel. HW-006 records permission to explore. Playtest 0.2 remains the working reference. All four drafts are untested. Next, choose one feature or pair to compare at the table.
 
 
 [Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)
