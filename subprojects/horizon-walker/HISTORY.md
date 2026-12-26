@@ -12,5 +12,12 @@
 
 Preserved the three substantive full reports, two derivatives and source request. Indexed exact 0.1 aliases, retained V1.0 exports, documented access limits and avoided combining different mechanics. No rules rewritten or approved by this task.
 
+## 2026-12-22 · Review branch
+
+[Four drafts and twelve loose ideas](https://github.com/finakechi/DnDHomebrew/commit/5fa4768e6c5534addb03bcd53312a01363f165a6) explore movement, spells, rescue and shared travel. [HW-006](https://github.com/finakechi/DnDHomebrew/blob/5fa4768e6c5534addb03bcd53312a01363f165a6/subprojects/horizon-walker/DECISIONS.md) authorizes comparison. The mechanics stay on the branch. Playtest 0.2 remains Working.
+
+## 2026-12-26 · Maintenance
+
+Linked the [comparison](https://github.com/finakechi/DnDHomebrew/blob/5fa4768e6c5534addb03bcd53312a01363f165a6/subprojects/horizon-walker/experiments/four-drafts-2026-12-22.md#quick-comparison) separately from the October alternatives. Checked [section 5](versions/playtest-0.2-2026-10-15.md#5-complete-player-facing-rules) and corrected the level 17 name, level 15 test timing and Ethereal Step tracking in the summaries. No rules changed.
 
 [Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)

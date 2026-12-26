@@ -1,14 +1,26 @@
-# DnDHomebrew
-Various DnD Homebrew ideas.
+# D&D Homebrew
 
-This workspace preserves Noah's designs, alternatives and development history. Begin with [PROJECT_INDEX.md](PROJECT_INDEX.md), then read the relevant subproject's STATUS.md before continuing work.
+**[Resume work](PROJECT_STATUS.md)** · **[All projects](PROJECT_INDEX.md)**
 
-- [Project status](PROJECT_STATUS.md) — active work and next steps.
-- [Governance](GOVERNANCE.md) — authority, approval and version rules.
-- [ChatGPT Project Instructions](CHATGPT_PROJECT_INSTRUCTIONS.md) — copy the complete file into the project's Instructions field.
-- [Audit](audit/AUDIT_REPORT.md), [source inventory](audit/SOURCE_INVENTORY.md), [conflicts](audit/CONFLICT_REGISTER.md), and [verification](audit/VERIFICATION_REPORT.md).
-- [Drive assets](https://drive.google.com/drive/folders/1Aq4LsIz2po3W6dUfvVPRXLHL4koADgbK).
+Pick up a draft, find an older idea or check what still needs a decision.
 
-Most recovered designs are working or proposed. A polished report, a “recommended” label, or a later upload does not establish approval. Preserved source documents retain their historical wording; current STATUS and DECISIONS records define their scope.
+## Remember the idea?
 
-Last verified: 2026-10-23 (America/New_York). The [original README](https://github.com/finakechi/DnDHomebrew/blob/8aa3e70fba2dc24df11c641c83af46374c845818/README.md) remains in Git history; its opening text is retained above.
+- [A Ranger who teleports](PROJECT_INDEX.md#horizon-walker-2024)
+- [A Rogue with a cane](PROJECT_INDEX.md#bartitsu-rogue)
+- [A Fighter with field tricks](PROJECT_INDEX.md#veteran-fighter)
+- [Dungeon turns, light and morale](PROJECT_INDEX.md#hearth--hazard)
+- [Twelve classes for Shadowdark](PROJECT_INDEX.md#shadowdark)
+- [The werewolf with runes](PROJECT_INDEX.md#amadeus-tresendar)
+- [Builds, rules and deadly dungeons](PROJECT_INDEX.md#builds-rules-and-adventures)
+- [Campaign sources](PROJECT_INDEX.md#stormkingbigby)
+
+Every status page gives a next step and links the available source. **Working** identifies the version to use. Check the decision record for what’s **Approved**.
+
+## Project records
+
+[How decisions work](GOVERNANCE.md) · [Maintenance checklist](MAINTENANCE.md) · [Project instructions](CHATGPT_PROJECT_INSTRUCTIONS.md)
+
+[Source inventory](audit/SOURCE_INVENTORY.md) · [Open conflicts](audit/CONFLICT_REGISTER.md) · [Verification](audit/VERIFICATION_REPORT.md) · [Initial audit](audit/AUDIT_REPORT.md) · [Original README](https://github.com/finakechi/DnDHomebrew/blob/8aa3e70fba2dc24df11c641c83af46374c845818/README.md)
+
+[Drive assets](https://drive.google.com/drive/folders/1Aq4LsIz2po3W6dUfvVPRXLHL4koADgbK) require access.

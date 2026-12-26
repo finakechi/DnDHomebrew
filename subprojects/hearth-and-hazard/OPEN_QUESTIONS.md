@@ -1,6 +1,6 @@
 # Hearth & Hazard open questions and roadmap
 
-Resolve these eight source decision gates first. Recommendations below describe the draft, not selections made by Noah.
+Start with [question 1 in section 15.1](versions/foundation-draft-v0.1.md#151-must-decide-now). How much conversion should existing 2024 material need? All eight recommendations below remain Proposed.
 
 | Gate | Draft recommendation | Alternatives retained |
 |---|---|---|

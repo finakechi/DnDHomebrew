@@ -2,7 +2,7 @@
 
 ## Established review work
 
-1. Decide whether to test Perfect Leverage with the written 2d6 discount or the audit's proposed 1d6 discount/three-effect alternative. Preserve both; C-004 remains open.
+1. Compare [Perfect Leverage as written](versions/provisional-design-2026-10-05.md#6-current-provisional-subclass) with the [audit proposal](archive/mechanical-balance-audit-2026-10-05.md#recommendations-and-recalculated-effects). Which discount should be tested first, 2d6 or 1d6 per effect? Both retain three effects. C-004 stays open.
 2. Resolve Practiced Cane stacking, damaging unarmed eligibility, mastery selection, Grapple/escape DC and duration wording in an explicitly identified revision.
 3. Test Counterstroke with varied melee attention, reaction competition and actual off-turn Sneak Attack qualification; avoid assuming every enemy attacks the Rogue.
 4. Test free level-9 and level-11 combinations and level-17 multi-effect control separately from weapon DPR.

@@ -24,7 +24,7 @@
     "library_file_id": "libfile_8e25a76783908191b56b35dde6a3dcbb",
     "sha256": "c9e7adc2a53afbe7abd8d19f7215ae66e18b4e9e952e7c18c69e3006b1ccc413",
     "access": "retrieved",
-    "preserved_destination": "https://docs.google.com/spreadsheets/d/1flxRMks_EzlZpUN_Jm9EejzAJQWqq-6_/edit?usp=drivesdk&ouid=107465704497276850947&rtpof=true&sd=true",
+    "preserved_destination": "https://docs.google.com/spreadsheets/d/1flxRMks_EzlZpUN_Jm9EejzAJQWqq-6_/edit",
     "archived_original_drive_file_id": "1flxRMks_EzlZpUN_Jm9EejzAJQWqq-6_"
   },
   {
@@ -85,7 +85,7 @@
     "library_file_id": "libfile_9e2262ee51088191ad936aa4046ad8b0",
     "sha256": "6e1beed9f0e7a090a28cfd336a68966a959a797090b0601c311174627ccca182",
     "access": "retrieved",
-    "preserved_destination": "https://docs.google.com/document/d/1W_fI9ag08nfSeSY9X0-cNluBLLCIE20C/edit?usp=drivesdk&ouid=107465704497276850947&rtpof=true&sd=true",
+    "preserved_destination": "https://docs.google.com/document/d/1W_fI9ag08nfSeSY9X0-cNluBLLCIE20C/edit",
     "archived_original_drive_file_id": "1W_fI9ag08nfSeSY9X0-cNluBLLCIE20C"
   },
   {
@@ -181,57 +181,82 @@
     "source_id": "SRC-019",
     "original_path": "/DnD Homebrew/Pasted markdown(1).md",
     "library_file_id": "libfile_2e00b8ea046c819198b6cc40246f7378",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "b8a58db1d446c5237b358a750f5645ac172f5bb068eb140f902004844433cbb0",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": "subprojects/veteran-fighter/archive/initial-design-research.md",
+    "bytes": 83400,
+    "lines": 799,
+    "description": "Veteran research · alias of SRC-056",
+    "preserved_sha256": "b8a58db1d446c5237b358a750f5645ac172f5bb068eb140f902004844433cbb0",
+    "exact_original_bytes": true
   },
   {
     "source_id": "SRC-020",
     "original_path": "/DnD Homebrew/Pasted markdown(2).md",
     "library_file_id": "libfile_1e88a1757a508191ba354ab67fbeb9fa",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "b8a58db1d446c5237b358a750f5645ac172f5bb068eb140f902004844433cbb0",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": "subprojects/veteran-fighter/archive/initial-design-research.md",
+    "bytes": 83400,
+    "lines": 799,
+    "description": "Veteran research · alias of SRC-056",
+    "preserved_sha256": "b8a58db1d446c5237b358a750f5645ac172f5bb068eb140f902004844433cbb0",
+    "exact_original_bytes": true
   },
   {
     "source_id": "SRC-021",
     "original_path": "/DnD Homebrew/Pasted markdown(3).md",
     "library_file_id": "libfile_0cf2b83db5d88191a4881a26f8cd0369",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "dc68fa591657dfbe0dfa9fb6bb552564da291e652b7f4ef1dc25098e764c5403",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": null,
+    "bytes": 13790,
+    "lines": 305,
+    "description": "Veteran Iteration D request"
   },
   {
     "source_id": "SRC-022",
     "original_path": "/DnD Homebrew/Pasted markdown(4).md",
     "library_file_id": "libfile_6951b9c676848191b38f0b1422d58bff",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "2fb5bc77b6e2d70514e36cda4ccd52141b42fdcdcb10ec41a49b8b22f52d860d",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": null,
+    "bytes": 14922,
+    "lines": 413,
+    "description": "Veteran wording brief"
   },
   {
     "source_id": "SRC-023",
     "original_path": "/DnD Homebrew/Pasted markdown(5).md",
     "library_file_id": "libfile_3295ed53737c8191aafae91e73096baa",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "0d35513cf72751dbbd5097edf302ca40671dd513ea795439c3555c726a75f1e2",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": null,
+    "bytes": 17629,
+    "lines": 790,
+    "description": "Project handoff template"
   },
   {
     "source_id": "SRC-024",
     "original_path": "/DnD Homebrew/Pasted markdown(6).md",
     "library_file_id": "libfile_cb192769e7648191ab2926683400b7fb",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "1eedee681a0127a24ef66f3f7e71cb81b5e533c3c78004a53259180170534819",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": null,
+    "bytes": 23114,
+    "lines": 857,
+    "description": "Bartitsu research request"
   },
   {
     "source_id": "SRC-025",
     "original_path": "/DnD Homebrew/Pasted markdown.md",
     "library_file_id": "libfile_abf2d46fd71081919e0992558f4d4b8a",
-    "sha256": null,
-    "access": "unreadable-writing-block",
-    "preserved_destination": null
+    "sha256": "4907ce4a5f8364ef1e5da0c539bd8786672e13882e08dfd835449fb008cf7800",
+    "access": "Read in full 2026-12-26. Historical writing block retained in place.",
+    "preserved_destination": null,
+    "bytes": 18496,
+    "lines": 474,
+    "description": "Veteran Iterations A–C research brief"
   },
   {
     "source_id": "SRC-026",
@@ -710,9 +735,14 @@
     "renditions": [
       {
         "destination": "subprojects/veteran-fighter/experiments/proposed-playtest-revision-2-recovered-2026-10-24.md",
-        "sha256": "1e3ad974b30ee12a6bf0b379cd3d864fb21a85981d6a799e7c6713c1184a59e0",
+        "sha256": "34c32f35729604319064d0c08cc96ced61b215aa125d1e23d8794f843f7d643b",
         "scope": "Complete Revision 2 subclass rules; original transcript lines 1031–1424",
-        "formatting_only": true
+        "formatting_only": true,
+        "previous_rendition": {
+          "commit": "52cdd01d30c179046a61056e1530943b90ac29e9",
+          "sha256": "1e3ad974b30ee12a6bf0b379cd3d864fb21a85981d6a799e7c6713c1184a59e0",
+          "change": "2026-12-26 removed a personal attribution in editorial metadata only. Rules unchanged."
+        }
       }
     ]
   }

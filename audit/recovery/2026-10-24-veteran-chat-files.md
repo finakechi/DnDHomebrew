@@ -1,5 +1,7 @@
 # Veteran chat attachment bundle inspection
 
+[Current priorities](../../PROJECT_STATUS.md) · [Recovery status](../ACCESS_AND_RECOVERY.md) · [Veteran evidence](../CONFLICT_REGISTER.md#veteran-evidence)
+
 Verified: 2026-10-24 (America/New_York). **No new draft recovered.** The uploaded ZIP contains two exact duplicates of already preserved sources, not a complete ChatGPT conversation export.
 
 ## Supplied source

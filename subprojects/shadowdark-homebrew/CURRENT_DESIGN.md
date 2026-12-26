@@ -1,6 +1,6 @@
 # Shadowdark current design pointer
 
-There is no local duplicate mechanics document. Continue in the external repository using its current [status](https://github.com/finakechi/Shadowdark/blob/main/PROJECT_STATUS.md) plus [PR #1](https://github.com/finakechi/Shadowdark/pull/1) until that proposal is merged or replaced.
+There is no local duplicate mechanics document. Continue in the external repository using its current [status](https://github.com/finakechi/Shadowdark/blob/e0bc86819ee078e1d1aa59c5731eb3b3ff311c76/PROJECT_STATUS.md) plus [PR #1](https://github.com/finakechi/Shadowdark/pull/1) until that proposal is merged or replaced.
 
 At the audited head, [SD-019/021](https://github.com/finakechi/Shadowdark/blob/e0bc86819ee078e1d1aa59c5731eb3b3ff311c76/docs/decisions/decision-log.md) establish twelve class identities and Cleric/Rogue names. [Class roster](https://github.com/finakechi/Shadowdark/blob/e0bc86819ee078e1d1aa59c5731eb3b3ff311c76/docs/characters/class-roster.md) and [complete-kit evaluation](https://github.com/finakechi/Shadowdark/blob/e0bc86819ee078e1d1aa59c5731eb3b3ff311c76/docs/characters/class-kit-evaluation.md) contain proposed adaptations. HB-001/002/003/004 and SD-016/017/018/020/022 remain Proposed where no explicit acceptance is recorded.
 

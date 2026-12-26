@@ -1,5 +1,7 @@
 # Initial project audit
 
+[Current priorities](../PROJECT_STATUS.md) · [Recovery status](ACCESS_AND_RECOVERY.md) · [Veteran evidence](CONFLICT_REGISTER.md#veteran-evidence)
+
 Audit date: 2026-10-23 (America/New_York). This record precedes the organizational implementation. It is an audit of accessible evidence, not certification of the complete historical project.
 
 ## Scope and method
@@ -41,7 +43,7 @@ Use focused overview/status/current-design/decisions/history/open-question/asset
 
 ## Unresolved coverage
 
-See SOURCE_INVENTORY.md for the seven unreadable blocks. Missing full conversations, later experiment drafts, exact adoption of many historical assistant recommendations, and actual table-play evidence remain explicit gaps. A recovery request is a task, not permission to fill missing mechanics by inference. Fresh external rules verification belongs to future substantive design work.
+The seven blocks unreadable in October [were identified in December](ACCESS_AND_RECOVERY.md#writing-blocks). Missing full conversations, later experiment drafts, exact adoption of many historical assistant recommendations, and actual table-play evidence remain explicit gaps. A recovery request is a task, not permission to fill missing mechanics by inference. Fresh external rules verification belongs to future substantive design work.
 
 ## Implementation boundary
 

@@ -1,22 +1,28 @@
-# Bartitsu Rogue status
+# Bartitsu Rogue
 
-Last verified: 2026-10-23 (America/New_York).
+**Paused** · [October 5 provisional subclass](versions/provisional-design-2026-10-05.md#6-current-provisional-subclass) · Working
 
-**Stage:** provisional complete subclass; balance and wording revision pending.
+**Last step** — [The balance audit](archive/mechanical-balance-audit-2026-10-05.md#recommendations-and-recalculated-effects) flagged cumulative control and off-turn damage at levels 13 and 17, 2026-10-05.
 
-**Active version:** October 5 Design Report, Section 6; Working, not finally approved. Complete source recovered from DOCX and rendered to a searchable Markdown rendition.
+**Resume here** — [Choose the first Perfect Leverage test](OPEN_QUESTIONS.md). Compare the two discounts below.
 
-**Latest completed material recovered:** mechanical balance audit, live-formula workbook, reproduction ZIP and originality review. The audit's dated verdict is Slightly Overtuned with moderate confidence, concentrating concern on levels 13/17 and cumulative off-turn damage/control. No new independent recalculation or actual playtest occurred in this archive task.
+## Level 17 options
 
-**Confirmed direction:** preserve Rogue identity, cane/leverage/counter theme and meaningful off-turn Sneak Attack; do not add Monk-style Extra Attack, a scaling martial-arts die or a point pool. These are recorded working design boundaries, not proof of approval of every numeric feature.
+| Version | Discount per effect | Maximum effects |
+|---|---|---|
+| [Working draft](versions/provisional-design-2026-10-05.md#6-current-provisional-subclass) | 2d6 | 3 |
+| [Proposed test](archive/mechanical-balance-audit-2026-10-05.md#recommendations-and-recalculated-effects) | 1d6 | 3 |
 
-**Current questions/work:** Perfect Leverage's 2d6 discount plus three effects; Counterstroke frequency; Practiced Cane/magic bonus stacking; unarmed/Finesse and mastery wording; control sizes/escape/save choices. Audit proposals remain unadopted.
+Keep the cane, grappling, improvised weapons and off-turn Sneak Attack central to the Rogue. The draft avoids Extra Attack, a scaling martial arts die and a point pool.
 
-**Next action:** review the audit's specific wording and level-17 options against the provisional baseline; select changes explicitly before editing a new version.
+## What still needs checking
 
-**Sources:** [current design](CURRENT_DESIGN.md), [decisions](DECISIONS.md), [balance audit](archive/mechanical-balance-audit-2026-10-05.md), [assets](assets/ASSET_INDEX.md), C-004/C-005.
+The audit judged the draft slightly overtuned with moderate confidence. It modeled outcomes. Actual table results and approval of tuning remain unverified.
 
-**Warning:** historical and originality reports contain old-edition/rules inaccuracies identified by the balance audit. They supply history/leads, not current rules authority or conclusive prior-art clearance.
+Check Counterstroke frequency, Practiced Cane bonus stacking, Finesse and mastery wording, and control limits. Verify current rules before relying on historical or originality reports. [C-004 and C-005](../../audit/CONFLICT_REGISTER.md) remain open.
 
+[Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md)
 
-[Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)
+[Overview](README.md) · [Current design](CURRENT_DESIGN.md) · [All projects](../../PROJECT_INDEX.md) · [Resume work](../../PROJECT_STATUS.md)
+
+Maintenance check · 2026-12-26

@@ -1,34 +1,35 @@
-# Project status
+# Resume work
 
-Last verified: 2026-10-24 (America/New_York) for Veteran source recovery; no new design adoption.
+[All projects](PROJECT_INDEX.md) · [Open conflicts](audit/CONFLICT_REGISTER.md) · [Home](README.md)
 
-The initial audit is recorded and additive organization is implemented. The workspace has six design-project handoffs plus one compact research workstream; [PROJECT_INDEX.md](PROJECT_INDEX.md) is the starting point. Text references, histories and experiments are indexed in GitHub. Five Drive subfolders held 19 initial preserved complex/visual/discussion assets; the October 24 Veteran transcript adds a twentieth. No source original was deleted or moved and no homebrew mechanics changed.
+## Latest review
 
-## Current focus: finish organization
+**Horizon Walker 2024 · In progress**
 
-Noah explicitly prioritized overall project organization on 2026-10-24. Subclass comparisons, mechanical revisions and version selection below are deferred until this organizational pass is complete. Public Test 1 and complete Proposed Revision 2 are both saved and indexed; no design decision is needed to complete organization.
+[Compare four Ranger drafts](https://github.com/finakechi/DnDHomebrew/blob/5fa4768e6c5534addb03bcd53312a01363f165a6/subprojects/horizon-walker/experiments/four-drafts-2026-12-22.md#quick-comparison) from 2026-12-22. Pick one feature or pair to test against [Playtest 0.2](subprojects/horizon-walker/versions/playtest-0.2-2026-10-15.md#5-complete-player-facing-rules). The drafts stay on the [review branch](https://github.com/finakechi/DnDHomebrew/tree/review/horizon-walker-four-drafts-2026-12-22). [Status](subprojects/horizon-walker/STATUS.md)
 
-**Completion boundary:** all seven workstreams have the required handoff records. Missing historical source content is tracked as recovery work, not a reason to keep the folder/index structure unfinished. Preserve open canon questions without demanding design choices during housekeeping.
+Suggested first test · Compare Gatekeeper’s [Sheltering Rift](https://github.com/finakechi/DnDHomebrew/blob/5fa4768e6c5534addb03bcd53312a01363f165a6/subprojects/horizon-walker/experiments/four-drafts-2026-12-22.md#c--gatekeeper) with 0.2’s [Spectral Defense](subprojects/horizon-walker/versions/playtest-0.2-2026-10-15.md#level-15-spectral-defense). At level 15, record who moves and whether a damaging area affects a creature again. No test result is recorded.
 
-## Design backlog — deferred
+## Older unfinished work
 
-1. **Veteran:** complete Proposed Revision 2 is recovered. Compare it with Public Test 1 and explicitly select the working design; retain unresolved A/A.1 attribution without inventing missing rules/files.
-2. **Bartitsu:** explicitly select wording/level-17 tuning for the next draft; audit advice is not adopted rules.
-3. **Horizon Walker:** test the integrated 0.2 package, particularly teleportation with damaging areas.
-4. **Hearth & Hazard:** answer Section 15's eight foundational questions before downstream rewrites.
-5. **Shadowdark:** resume in its external repository after checking live PR #1/status; twelve-class mechanics remain proposed.
-6. **Amadeus:** recover the complete monster stat block; source sheet alone is insufficient.
+Oldest first, using 2026 dates. **Paused** is an editorial label for work set aside during the [October closeout](https://github.com/finakechi/DnDHomebrew/commit/52cdd01d30c179046a61056e1530943b90ac29e9), pending a decision. Pick any one to resume.
 
-## Remaining administration
+- **July · Hearth & Hazard** — [Choose how much conversion 2024 material needs](subprojects/hearth-and-hazard/versions/foundation-draft-v0.1.md#151-must-decide-now). First of eight decisions before class rewrites. [Status](subprojects/hearth-and-hazard/STATUS.md)
+- **Oct 5 · Bartitsu Rogue** — [Compare the 2d6 and 1d6 discounts](subprojects/bartitsu-rogue/archive/mechanical-balance-audit-2026-10-05.md#recommendations-and-recalculated-effects) at level 17. Keep the three-effect limit the same for both tests. [Status](subprojects/bartitsu-rogue/STATUS.md)
+- **Oct 23 · Shadowdark** — [Check the open pull request](https://github.com/finakechi/Shadowdark/pull/1), then write the shared action and casting rules in that project. [Status](subprojects/shadowdark-homebrew/STATUS.md)
+- **Oct 24 · Veteran Fighter** — [Compare starting Lessons and the cost of Deliver and Misdirect](audit/recovery/2026-10-24-veteran-feedback-transcript.md#verified-package-comparison). Public Test 1 remains Working. Revision 2 is Proposed. [Status](subprojects/veteran-fighter/STATUS.md)
+- **Nov 12 · Research** — [Check the Fighter accuracy brief](subprojects/build-and-rules-research/CURRENT_DESIGN.md#fighter-accuracy). Keep disadvantage in every case. Previous answers are unverified. [Other briefs](subprojects/build-and-rules-research/CURRENT_DESIGN.md)
 
-The current project context already supplies the core project instructions. [CHATGPT_PROJECT_INSTRUCTIONS.md](CHATGPT_PROJECT_INSTRUCTIONS.md) remains the maintained master; compare and manually replace it only if an update is needed. No tool here can update that field or persistent memory. Seven older writing blocks and missing complete chats/drafts are listed in [ACCESS_AND_RECOVERY.md](audit/ACCESS_AND_RECOVERY.md).
+## Missing evidence
 
-Use [MAINTENANCE.md](MAINTENANCE.md) during relevant sessions. No background synchronization or scheduled task exists. The [verification report](audit/VERIFICATION_REPORT.md) records checks and limitations; [CONFLICT_REGISTER.md](audit/CONFLICT_REGISTER.md) preserves unsettled precedence rather than guessing it.
+**Blocked · Amadeus** — [Recover the monster response](subprojects/amadeus-tresendar/STATUS.md) through the legendary actions and any amendments. The player sheet can’t fill in missing statistics.
 
-## Source recovery follow-up
+**Unclear · Veteran A/A.1 wording** — [The excerpts and transcript differ](audit/CONFLICT_REGISTER.md#veteran-evidence). Only pursue the missing wording if resuming this experiment. [Both complete packages](subprojects/veteran-fighter/STATUS.md) are available.
 
-The [October 23 recovery attempt](audit/recovery/2026-10-23-veteran-amadeus.md) found an older Amadeus cheat sheet and an external copy of September 30 Veteran research. At that time, complete A/A.1, Revision 2 and Amadeus monster outputs were unrecovered. Revision 2 was subsequently recovered below; A/A.1 attribution and Amadeus remain open. Exact message/export requirements are now documented; existing working-version and approval states remain unchanged.
+**Unclear · StormKingBigby** — [Locate the campaign master](audit/ACCESS_AND_RECOVERY.md#stormkingbigby). Current file unverified.
 
-## October 24 Veteran transcript recovery
+## Finished recovery work
 
-The [complete supplied transcript](https://drive.google.com/file/d/14fEbGMwtOUQA6ZIf0CfCFYP2zVwWBwlA/view?usp=drivesdk) contains all Proposed Revision 2 mechanics, now [preserved as a readable rules rendition](subprojects/veteran-fighter/experiments/proposed-playtest-revision-2-recovered-2026-10-24.md). It does not corroborate A/A.1 or the restricted Follow-Up exchange previously attributed to this chat. The [recovery record](audit/recovery/2026-10-24-veteran-feedback-transcript.md) corrects that evidence boundary and the confusion between assistant messages and draft files. Earlier missing-Revision-2 statements above are historical; Amadeus and other recovery gaps remain unchanged. No replacement design was adopted. The user has supplied project instructions in the current project context; installation of every maintained master line was not independently verified.
+[Revision 2 recovered](audit/recovery/2026-10-24-veteran-feedback-transcript.md) · [Seven writing blocks identified](audit/ACCESS_AND_RECOVERY.md#writing-blocks) · [Verification](audit/VERIFICATION_REPORT.md)
+
+No full design has a verified release or completion decision. Maintenance checked 2026-12-26.

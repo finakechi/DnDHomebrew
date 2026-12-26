@@ -1,5 +1,7 @@
 # Veteran and Amadeus source recovery attempt
 
+[Current priorities](../../PROJECT_STATUS.md) · [Recovery status](../ACCESS_AND_RECOVERY.md) · [Veteran evidence](../CONFLICT_REGISTER.md#veteran-evidence)
+
 Date: 2026-10-23 (America/New_York). **Result: partial source discovery; complete requested outputs remain unrecovered.** This is an evidence and locator record, not recreated mechanics. No rule or version was adopted by this attempt.
 
 ## Results by target
