@@ -16,7 +16,7 @@ Use the complete source for eligibility, costs, timing, equipment and recursion 
 
 **Complete Proposed alternative:** [Proposed Playtest Revision 2](experiments/proposed-playtest-revision-2-recovered-2026-10-24.md), recovered from the supplied transcript on October 24. It integrates Deliver/Misdirect into the one PF choice, uses 3/4/5/6/7 known Lessons, and has 19 selectable Lessons. Its text expressly says it is not adopted or playtested. [The recovery comparison](../../audit/recovery/2026-10-24-veteran-feedback-transcript.md) records the exact changed gates and Parting Blow trigger. Public Test 1 remains unchanged.
 
-**Uncorroborated experimental history:** [A/A.1 relationship and evidence limits](experiments/two-lane-and-revision-2-handoff.md). Earlier memory/retrieval attributes restricted Procedure→Follow-Up permissions to A/A.1, but the complete supplied feedback transcript contains neither those labels nor the choices. Do not merge that summary into either complete rules source or assume a missing original draft file existed.
+**Experimental · [Two-lane A/A.1](experiments/two-lane-and-revision-2-handoff.md)** — User excerpts support the exploration request. The four-option mapping comes from a summary. Attribution to the supplied transcript and exact rules remain [unverified](../../audit/CONFLICT_REGISTER.md#veteran-evidence). Keep this experiment separate.
 
 
 [Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)

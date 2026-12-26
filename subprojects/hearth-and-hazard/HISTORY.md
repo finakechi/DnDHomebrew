@@ -14,5 +14,8 @@ The draft retains alternatives instead of silently choosing a full rules convers
 
 Retained the original DOCX in designated Drive storage and created a searchable Markdown rendition in version control. Added scope, status, decision and recovery records. Nothing labeled “Core Rule” in the source was promoted to user-approved canon.
 
+## 2026-12-26 · Maintenance
+
+Linked [the first compatibility choice](versions/foundation-draft-v0.1.md#151-must-decide-now) directly. HH-003 remains open. No change to the foundation or its alternatives.
 
 [Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)

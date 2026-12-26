@@ -1,6 +1,6 @@
 # Amadeus open questions and roadmap
 
-1. Recover the complete October 7 monster response/export and any later amendments.
+1. Use the [October 7 search terms](../../audit/recovery/2026-10-23-veteran-amadeus.md#useful-search-clues-from-summaries) to recover the response through the legendary actions and any amendments.
 2. Confirm the intended edition, encounter context and version approved for use.
 3. Compare all traits/actions/legendary actions against the stated amalgamation brief, separating source-sheet mechanics from final monster design.
 4. Only after recovery, evaluate challenge, action economy, lightning/rune resources and table tests.

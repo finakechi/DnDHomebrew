@@ -14,4 +14,4 @@ This is a register of sources found in recovered work, not a fresh certification
 
 For future verification, record edition, publication/version date, access date, exact section/page, authority type, accessible scope and unresolved interpretation. Separate official text, licensed reproduction, unofficial transcription, community analysis and original homebrew. Do not copy paid sourcebooks into this public repository.
 
-Corpses/objects, Blindsight and Ranger-specific spells are pending reference work in [research notes](../subprojects/build-and-rules-research/STATUS.md); no answer is fabricated here.
+[Research briefs](../subprojects/build-and-rules-research/CURRENT_DESIGN.md) track the Rune Knight build, corpses and Blindsight, Ranger spells, survival dungeon, schools of magic and Fighter hit chances. The previous answers remain unverified.

@@ -1,22 +1,21 @@
-# Build and rules research status
+# Builds, rules and adventures
 
-Last verified: 2026-10-23 (America/New_York).
+**Unclear** · [Six working briefs](CURRENT_DESIGN.md) · Prior answers and selections unverified
 
-**Stage:** brief recovery; no complete accepted build or selected adventure established.
+**Last step** — [The level 20 Fighter question expanded to three Armor Classes](HISTORY.md#november-2026), 2026-11-12.
 
-**Active version:** none. Three separate briefs are retained below; they are not one shared campaign specification.
+**Resume here** — [Check the accuracy comparison](CURRENT_DESIGN.md#fighter-accuracy) for disadvantage at Armor Class 24, 26 and 31 before reusing any numbers.
 
-**Rune Knight, October 6:** D&D 2024 build using Stone/Cloud/Storm/Fire passive skill-related benefits, remaining fairly effective in combat; multiclassing allowed, no Spellcasting levels. Exact build proposals and final selection were not recovered.
+## Find a brief
 
-**Rules, October 8/15:** investigate corpse creature/object status and Blindsight across 5e/2024; list Ranger-specific spells across both editions. Original questions are visible; complete researched answers are unavailable here.
+- [Rune Knight skill build](CURRENT_DESIGN.md#rune-knight-skills) · [Fighter accuracy and feats](CURRENT_DESIGN.md#fighter-accuracy)
+- [Corpses and Blindsight](CURRENT_DESIGN.md#corpses-and-blindsight) · [Ranger spells](CURRENT_DESIGN.md#ranger-spells) · [Schools of magic](CURRENT_DESIGN.md#schools-of-magic)
+- [Deadly level 10–15 dungeon](CURRENT_DESIGN.md#survival-dungeon)
 
-**Dungeon brief, October 20:** published standalone D&D 5e/2024 dungeon, levels 10–15, one large location over multiple sessions, deadly traps and survival; direct links requested. No selected adventure or completed shortlist recovered.
+Each question stands alone. The high-level dungeon brief is independent of Shadowdark’s level 1 campaign. Keep original answers and any later research separate.
 
-**Latest work:** these visible briefs were indexed; no new research answer produced by organizational housekeeping.
+[Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md)
 
-**Next action:** choose the relevant research brief when resuming, recover its original answer if available, then verify current primary rules or publisher information before making a recommendation.
+[Overview](README.md) · [Briefs](CURRENT_DESIGN.md) · [All projects](../../PROJECT_INDEX.md) · [Resume work](../../PROJECT_STATUS.md)
 
-**Warnings:** Rune Knight is legacy supplement material used with a 2024 build target; “no Spellcasting levels” does not by itself forbid every magical Rune Knight feature. The level-10–15 dungeon brief does not apply to Shadowdark's separate level-1 campaign.
-
-
-[Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)
+Maintenance check · 2026-12-26

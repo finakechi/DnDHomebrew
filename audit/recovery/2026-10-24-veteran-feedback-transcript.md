@@ -1,5 +1,7 @@
 # Veteran feedback transcript recovery
 
+[Current priorities](../../PROJECT_STATUS.md) · [Recovery status](../ACCESS_AND_RECOVERY.md) · [Veteran evidence](../CONFLICT_REGISTER.md#veteran-evidence)
+
 Verified 2026-10-24 (America/New_York), against repository main `faf7762c7bb7c0be3204add157ca38fa2d232faa`. **Complete Proposed Playtest Revision 2 recovered; A/A.1 attribution remains uncorroborated.** This is source recovery and correction, not a mechanical redesign or adoption.
 
 ## Source and preservation
@@ -62,7 +64,7 @@ The final proposal follows Option B from this transcript. Its preceding “Optio
 
 ## Next action
 
-Use the two complete sources for an explicit baseline-versus-Revision-2 design comparison, then record the next working-version choice. Resolve the A/A.1 attribution only if needed for that choice or if direct evidence is supplied; do not send Noah through the same completed chat or attachment search again. Continue Misdirect/Tool exploration only within the selected design scope. No new rules, replacement approval, numerical model rerun or playtest outcome is established by this recovery.
+Use the two complete sources for an explicit baseline-versus-Revision-2 design comparison, then record the next working-version choice. Resolve the A/A.1 attribution only if needed for that choice or if direct evidence is supplied; do not repeat the completed chat or attachment search. Continue Misdirect/Tool exploration only within the selected design scope. No new rules, replacement approval, numerical model rerun or playtest outcome is established by this recovery.
 
 ## Local verification
 

@@ -1,6 +1,6 @@
 # Amadeus Tresendar asset index
 
-Last verified: 2026-10-23 (America/New_York).
+Asset check · 2026-12-26. Drive identities and checksums verified with account access.
 
 Designated [Drive folder](https://drive.google.com/drive/folders/1CFg6A-Gf3Jq-ItHuYg2bRrJBlU6_PnKp). Existing sharing was not changed. Links were verified as accessible to the connected account; they are not claims of public access.
 

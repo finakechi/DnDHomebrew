@@ -1,5 +1,9 @@
 # Verification report
 
+[Latest checks](#december-2026) · Earlier figures below are dated snapshots.
+
+[Current priorities](../PROJECT_STATUS.md) · [Recovery status](ACCESS_AND_RECOVERY.md) · [Veteran evidence](CONFLICT_REGISTER.md#veteran-evidence)
+
 Verified on 2026-10-23 (America/New_York) after implementation. Local and connected-tool readback completed. This is verification of the stated scope, not a claim of complete conversation access.
 
 ## Checks completed
@@ -39,7 +43,7 @@ No complete-chat enumeration, original later Veteran experimental wording, full 
 
 Total: 20/25. Scores assess this organizational result and its declared scope, not game balance.
 
-## Remaining work
+## October 23 backlog at the time of the initial audit
 
 1. Manually install CHATGPT_PROJECT_INSTRUCTIONS.md in the Project's Instructions field.
 2. Recover full Veteran A/A.1/Revision 2 and Amadeus monster text before depending on exact mechanics.
@@ -57,3 +61,15 @@ This follow-up verifies the new recovery scope, not a repeat of the original bro
 The readable rules rendition contains all seven subclass-level feature headings, all 19 Lesson descriptions and both tables. A deterministic comparison confirms every non-table source word remains in order; table cells are checked separately, including inherited action labels. Gate counts are 12 at 3, 5 at 7 and 2 at 10; known Lessons are 3/4/5/6/7. All 19 Lesson bodies match Public Test 1 apart from the evidenced Parting Blow Action-trigger wording, ignoring formatting and prerequisite lines. No comparison result establishes balance or user adoption.
 
 Current records mark Revision 2 recovered and Proposed, retain Public Test 1 as Working baseline, and flag uncorroborated A/A.1 attribution. Amadeus and other missing-source gaps remain. Existing scores above describe the initial organizational audit and were not recalculated for this focused recovery. The changed-file/hash and navigation checks are recorded in the session verification; original source-manifest entries are retained unchanged.
+
+## December 2026
+
+**Maintenance · 2026-12-26.** Compared all nine commits reachable from the [main](https://github.com/finakechi/DnDHomebrew/commit/52cdd01d30c179046a61056e1530943b90ac29e9) and [review](https://github.com/finakechi/DnDHomebrew/commit/5fa4768e6c5534addb03bcd53312a01363f165a6) starting points. The review branch added one comparison file and updated seven records. No DnDHomebrew pull requests, issues or releases appeared in the collections. No removed project path surfaced in the commit trees.
+
+- Compared the seven status records with decisions, histories, open questions and the relevant rules, briefs or external records. Checked rendered Markdown links and section targets on both branches, including the comparison and two-click paths through All projects. Simulated the README, both indexes and seven statuses at 320 and 390 pixels per branch. These simulations cover local layouts only.
+- Direct paths reach all seven statuses, four local working designs, the external class evaluation, research briefs and the Amadeus recovery record. No verified monster file or StormKingBigby master was available to link. Private Drive access is separate.
+- Matched preserved local hashes and verified the Revision 2 rules body against the previous rendition. Only editorial metadata changed in that rendition. [Seven writing blocks](ACCESS_AND_RECOVERY.md#writing-blocks) now have complete reads and checksums.
+- Confirmed five designated Drive folders and 20 matching assets by ID, parent and checksum. The connected account has access. Two older source documents and the Shadowdark root listing also resolved. No sharing changes.
+- [Shadowdark #1](https://github.com/finakechi/Shadowdark/pull/1) was open at [e0bc868](https://github.com/finakechi/Shadowdark/commit/e0bc86819ee078e1d1aa59c5731eb3b3ff311c76). Checked status, decisions, roster, class comparison and related pointers. StormKingBigby was checked by metadata only.
+
+Scope excludes an exhaustive chat search, fresh official rules research, playtesting and validation of historical report bibliographies. [C-013](CONFLICT_REGISTER.md) covers old sandbox links and citation tokens.

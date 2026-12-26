@@ -1,6 +1,6 @@
 # Governance
 
-Established by Noah's organizational request on 2026-10-23. This governs documentation and continuity. It approves no new game mechanics.
+Established by the owner’s organizational request on 2026-10-23. This governs documentation and continuity. It approves no new game mechanics.
 
 ## Authority and evidence
 
@@ -16,7 +16,7 @@ Evidence labels: **Direct** means visible user text; **Documented** means an ava
 
 | State | Meaning |
 |---|---|
-| Approved | Explicitly accepted by Noah for a stated scope; link the evidence |
+| Approved | Explicitly accepted by the owner for a stated scope; link the evidence |
 | Working | Current development reference; may contain unresolved wording or proposals |
 | Proposed | Awaiting evaluation or acceptance |
 | Experimental | A deliberately isolated test or alternative; approval to explore is not approval to replace the baseline |

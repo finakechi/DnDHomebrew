@@ -3,7 +3,7 @@
 ## Established work
 
 1. Compare Public Test 1 with the now-complete [Proposed Revision 2](experiments/proposed-playtest-revision-2-recovered-2026-10-24.md), then explicitly select the working version for continued design. Revision 2 recovery is complete.
-2. Resolve A/A.1 source attribution (C-014) only if needed for that choice: the supplied entire feedback transcript does not contain the remembered labels/choices. Do not repeat the same searches, assume a lost file, or reconstruct exact rules from memory. Preserve Misdirect/noncombat Tool exploration as an open topic; earlier quoted user-request attribution remains uncorroborated.
+2. If resuming A/A.1, locate the original draft wording and match the user excerpts to it. See [C-014](../../audit/CONFLICT_REGISTER.md#veteran-evidence). The supplied transcript is already checked. Leave Misdirect and noncombat Tool applications open.
 3. Compare the chosen experiment with Public Test 1, especially Procedure eligibility, non-damaging Follow-Ups, Lesson count/gates and early-level play.
 4. For the baseline, clarify Hair Trigger die/timing, Weak Point qualification and reserved Veteran's Correction declaration before a public wording update. Preserve the original source snapshot.
 5. Run structured table tests of early contact, reaction costs, short/long days, melee/ranged builds, Lesson pick pressure, level-15 adaptation and boss/multiple-threat capstone cases.

@@ -1,5 +1,7 @@
 # Organization log
 
+[Current priorities](../PROJECT_STATUS.md) · [Recovery status](ACCESS_AND_RECOVERY.md) · [Veteran evidence](CONFLICT_REGISTER.md#veteran-evidence)
+
 ## 2026-10-23 audit checkpoint
 
 - Captured initial repository main `8aa3e70fba2dc24df11c641c83af46374c845818` and empty designated Drive state.
@@ -43,7 +45,7 @@ See VERIFICATION_REPORT.md for actual remote readback, source preservation and n
 
 ## October 24 complete Veteran transcript
 
-- Read Noah's supplied entire feedback transcript (REC-CHAT-001), preserving 57,676 original bytes in the existing Veteran Drive folder with size/parent/shared=false readback. This adds one asset; existing nineteen identities are unchanged.
+- Read the complete supplied feedback transcript (REC-CHAT-001), preserving 57,676 original bytes in the existing Veteran Drive folder with size/parent/shared=false readback. This adds one asset; existing nineteen identities are unchanged.
 - Recovered all Proposed Revision 2 mechanics into one Markdown rendition with headings and grouped tables; compared every Lesson body against Public Test 1 and checked source-text preservation. No mechanics rewritten or adopted.
 - Corrected earlier direct-source/file claims: A/A.1/restricted choices are absent from this supplied entire chat; retain the context/memory attribution with unresolved provenance under C-014. Do not infer nonexistent draft files or silently promote/supersede a design.
 - Updated Veteran status/current pointers/decisions/history/open work/asset/version indexes and central coverage/conflict records. Left Amadeus and other projects unchanged. Raw conversation remains in Drive; GitHub contains the rules rendition and source-backed recovery report.
@@ -51,4 +53,8 @@ See VERIFICATION_REPORT.md for actual remote readback, source preservation and n
 
 ## October 24 organization-first closeout
 
-Noah directed that overall organization be completed before subclass specifics. Updated central status to defer design comparisons and corrected the stale maintenance instruction that still requested Revision 2 recovery. Existing project instructions are present in session context; do not present installation as a known outstanding blocker. Checked all seven handoff sets, 570 relative references and two anchors: no missing required files, broken references or original-source hash mismatches. The old checker hardcoded October 23 and incorrectly flagged Veteran's newer October 24 status; corrected the check to recognize an ISO verification date. Prior remote/Drive checks retain their stated scope; this pass did not revalidate every external rule or recover missing historical texts. Organizational structure is complete within audited access; content-recovery and creative decisions remain separate backlog.
+The owner directed that overall organization be completed before subclass specifics. Updated central status to defer design comparisons and corrected the stale maintenance instruction that still requested Revision 2 recovery. Existing project instructions are present in session context; do not present installation as a known outstanding blocker. Checked all seven handoff sets, 570 relative references and two anchors: no missing required files, broken references or original-source hash mismatches. The old checker hardcoded October 23 and incorrectly flagged Veteran's newer October 24 status; corrected the check to recognize an ISO verification date. Prior remote/Drive checks retain their stated scope; this pass did not revalidate every external rule or recover missing historical texts. Organizational structure is complete within audited access; content-recovery and creative decisions remain separate backlog.
+
+## 2026-12-26 · Resume navigation
+
+Replaced the completed organization queue with [priorities and blockers](../PROJECT_STATUS.md). Added topic searches, dates, direct working links and a next step to [All projects](../PROJECT_INDEX.md). Retained review-only drafts on their branch. Recorded the seven newly readable sources, two research requests and the unresolved Veteran discrepancy. Removed personal attributions from public documentation. No game rules, original source bytes, approval decisions or external projects changed. [Verification scope](VERIFICATION_REPORT.md#december-2026).

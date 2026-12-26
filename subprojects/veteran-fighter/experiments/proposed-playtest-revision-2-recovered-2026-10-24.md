@@ -1,7 +1,7 @@
 <!-- Archival rendition: metadata below is not part of the historical rules. -->
 **Proposed Playtest Revision 2 — recovered 2026-10-24.** This is a historical **Proposed** draft, not an adopted replacement or a playtest result.
 
-Source: Noah's supplied complete “Veteran Subclass Feedback” transcript, [REC-CHAT-001](https://drive.google.com/file/d/14fEbGMwtOUQA6ZIf0CfCFYP2zVwWBwlA/view?usp=drivesdk); original filename `Pasted text(3).txt`. The original has no message timestamps or message IDs. This rendition preserves the complete subclass rules at source lines 1031–1424; headings, spacing, and two Markdown tables are formatting changes only. Repeated action cells in the grouped table are expanded for readability. The original response introduction and revision-summary commentary remain in the source transcript; no missing wording has been invented.
+Source: The supplied complete “Veteran Subclass Feedback” transcript, [REC-CHAT-001](https://drive.google.com/file/d/14fEbGMwtOUQA6ZIf0CfCFYP2zVwWBwlA/view?usp=drivesdk); original filename `Pasted text(3).txt`. The original has no message timestamps or message IDs. This rendition preserves the complete subclass rules at source lines 1031–1424; headings, spacing, and two Markdown tables are formatting changes only. Repeated action cells in the grouped table are expanded for readability. The original response introduction and revision-summary commentary remain in the source transcript; no missing wording has been invented.
 
 [Recovery findings](../../../audit/recovery/2026-10-24-veteran-feedback-transcript.md) · [Baseline](../versions/public-test-1-2026-10-05.md) · [Experiment relationship](two-lane-and-revision-2-handoff.md)
 

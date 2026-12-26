@@ -1,26 +1,32 @@
-# Horizon Walker 2024 status
+# Horizon Walker 2024 · Ranger
 
-Working reference and experimental status checked 2026-12-22 (America/New_York).
+**In progress** · [Playtest 0.2](versions/playtest-0.2-2026-10-15.md#5-complete-player-facing-rules) is Working. Testing pending.
 
-**Stage:** complete working redesign ready for structured review/testing; no actual table validation recovered.
+**Last step** — [Four experimental drafts](experiments/four-drafts-2026-12-22.md#quick-comparison) added on the [review branch](https://github.com/finakechi/DnDHomebrew/tree/review/horizon-walker-four-drafts-2026-12-22), 2026-12-22.
 
-**Active version:** Public Playtest 0.2, dated October 15. The visible user summary prompt explicitly treats it as the current recommended design. **Working/proposed mechanics**, not a final approved release.
+**Resume here** — [Choose one feature or pair](experiments/four-drafts-2026-12-22.md#quick-comparison) to test against 0.2.
 
-**Latest completed material:** full player rules, Mark-dependency audit, comparison with V1.0/0.1, source register, theoretical damage review and a concrete playtest matrix.
+## What to compare
 
-**Confirmed brief:** reduce mandatory Hunter's Mark reliance, fundamentally expand Detect Portal, modernize all original features, preserve planar identity and treat Mark-dependent Ranger levels explicitly. Selection of 0.2 as the summary/reference baseline does not approve all proposed feature choices.
+| Draft | Question |
+|---|---|
+| A · Slipblade | When is moving worth giving up damage? |
+| B · Spellweaver | Does the Ranger use more spells besides Hunter’s Mark? |
+| C · Gatekeeper | What does moving an ally prevent? |
+| D · Waymaker | How often can both travelers use the gates? |
 
-**Current risk/questions:** reaction teleportation with damaging area spells; pool competition; multi-target attack/teleport caps; planar clue scope; concentration-protection cost; exact latest official-source verification.
+[Drafts and shared rules](experiments/four-drafts-2026-12-22.md) · [Twelve loose ideas](experiments/four-drafts-2026-12-22.md#loose-ideas) · [Review decision HW-006](https://github.com/finakechi/DnDHomebrew/blob/5fa4768e6c5534addb03bcd53312a01363f165a6/subprojects/horizon-walker/DECISIONS.md)
 
-**Next action:** run the complete integrated 0.2 test matrix, beginning with level-13/15 teleport-plus-area-spell cases and level-3 early-identity scenes, recording actual results before revision.
+HW-006 covers exploration only. A keeps the published class progression. B, C and D replace three later features. No draft selection or table result is recorded.
 
-**Sources:** [current design](CURRENT_DESIGN.md), [0.2 report](versions/playtest-0.2-2026-10-15.md), [decisions](DECISIONS.md), [history](HISTORY.md), C-006/C-007.
+## Testing 0.2
 
-**Outdated:** V1.0, 0.1, its editorial rendition and the earlier cleaned subclass are comparison/history sources. Four 0.1 attachments are byte-identical; suffixes do not represent separate revisions. Original paid Xanathar's chapter access was not established.
+Use the [integrated test plan](versions/playtest-0.2-2026-10-15.md#10-playtest-plan-and-revision-criteria). Compare damaging areas at level 13 with level 15, when Spectral Defense adds a reaction teleport. Also check level 3 movement and planar clues in scenes without portals.
 
-## Parallel review · 2026-12-22
+The brief calls for less dependence on Hunter’s Mark, better portal investigation and a recognizable planar Ranger. The [October versions](versions/README.md) and their derivatives remain separate. Section 4’s A–D options predate the December drafts. Access to the full original Xanathar’s chapter remains unverified.
 
-[Four experimental drafts](experiments/four-drafts-2026-12-22.md) explore personal movement, spell choice, rescue and shared travel. HW-006 records permission to explore. Playtest 0.2 remains the working reference. All four drafts are untested. Next, choose one feature or pair to compare at the table.
+[Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md)
 
+[Overview](README.md) · [Current design](CURRENT_DESIGN.md) · [All projects](../../PROJECT_INDEX.md) · [Resume work](../../PROJECT_STATUS.md)
 
-[Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)
+Maintenance check · 2026-12-26

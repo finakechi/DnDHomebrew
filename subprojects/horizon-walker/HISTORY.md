@@ -14,7 +14,10 @@ Preserved the three substantive full reports, two derivatives and source request
 
 ## 2026-12-22 · Four isolated alternatives
 
-Noah requested several rough drafts, a compact visual comparison and unfinished ideas. [Four experimental drafts](experiments/four-drafts-2026-12-22.md) share a rules section, four draft cards, three scenarios and twelve loose proposals. Checked the 2024 class and relevant spells. Estimates include critical hits and rounding on half damage. No trial results or promotion to Working. Prior rules and archival exports remain unchanged.
+The design brief requested several rough drafts, a compact visual comparison and unfinished ideas. [Four experimental drafts](experiments/four-drafts-2026-12-22.md) share a rules section, four draft cards, three scenarios and twelve loose proposals. Checked the 2024 class and relevant spells. Estimates include critical hits and rounding on half damage. No trial results or promotion to Working. Prior rules and archival exports remain unchanged.
 
+## 2026-12-26 · Maintenance
+
+Linked the [comparison](experiments/four-drafts-2026-12-22.md#quick-comparison) separately from the October alternatives. Checked [section 5](versions/playtest-0.2-2026-10-15.md#5-complete-player-facing-rules) and corrected the level 17 name, level 15 test timing and Ethereal Step tracking in the summaries. No rules changed.
 
 [Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)

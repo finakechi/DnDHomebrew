@@ -1,22 +1,21 @@
-# Hearth & Hazard status
+# Hearth & Hazard · Fantasy Heartbreaker
 
-Last verified: 2026-10-23 (America/New_York).
+**Paused** · [Foundation v0.1](versions/foundation-draft-v0.1.md) · Working draft with Proposed mechanics
 
-**Stage:** recovered foundation specification awaiting foundational decisions.
+**Last step** — [Section 15.1 set out eight decisions](versions/foundation-draft-v0.1.md#151-must-decide-now), July 2026. July 28 is the file creation date.
 
-**Active version:** System Design Draft v0.1, July 2026; Working reference whose mechanics remain Proposed. Original DOCX has 97 rendered pages. No later full revision or explicit answers to its decision gate were recovered.
+**Resume here** — [Choose the compatibility target](OPEN_QUESTIONS.md). Should 2024 content work unchanged, with light notes or with conversion?
 
-**Latest completed work:** comprehensive foundation covering core tests, actions, combat, environment, exploration, social systems, magic options, advancement, monster design, language standards and research/glossary appendices.
+## Before writing classes
 
-**Confirmed purpose:** a modular 2024-based fantasy adventure rules framework with more predictable world interaction and meaningful noncombat procedures. The generation request and draft establish the intended investigation; they do not adopt every recommended default.
+The draft recommends light notes. Compatibility affects actions, tone, environmental interactions, morale, exploration, advancement and Darkvision. No answers to the eight questions are verified.
 
-**Current work/questions:** Section 15's eight foundational choices, then class/spell/monster dependencies. No complete twenty-level class catalog, rewritten spell catalog or full bestiary is claimed.
+The 97-page draft covers tests, combat, world interaction, time, light, social procedures, magic options, progression and monster design. A full set of rewritten classes, spells and monsters is still unverified.
 
-**Next action:** resolve the eight “Must Decide Now” questions in Section 15 before investing in class, spell or monster rewrites.
+**Core** and **Optional** describe the draft’s proposals. Use its [original document](assets/ASSET_INDEX.md) for conversion questions. Shadowdark has its own exploration decisions. See [C-008](../../audit/CONFLICT_REGISTER.md).
 
-**Sources:** [current design](CURRENT_DESIGN.md), [full foundation](versions/foundation-draft-v0.1.md), [original asset](assets/ASSET_INDEX.md), [questions](OPEN_QUESTIONS.md), C-008.
+[Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md)
 
-**Warning:** source “Core,” “Recommended” and “Optional” labels are internal proposal labels. Do not merge this system with Shadowdark's twelve-class work or treat their exploration clocks as one approved procedure.
+[Overview](README.md) · [Current design](CURRENT_DESIGN.md) · [All projects](../../PROJECT_INDEX.md) · [Resume work](../../PROJECT_STATUS.md)
 
-
-[Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)
+Maintenance check · 2026-12-26

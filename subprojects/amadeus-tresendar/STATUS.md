@@ -1,28 +1,21 @@
-# Amadeus Tresendar status
+# Amadeus Tresendar · Runebound Loup Garou
 
-Last verified: 2026-10-23 (America/New_York).
+**Blocked** · [Recovery brief](CURRENT_DESIGN.md) · Working monster file unverified
 
-**Stage:** source recovery; no complete playable monster version available in this archive.
+**Last step** — [Located the 2023 character cheat sheet](../../audit/recovery/2026-10-23-veteran-amadeus.md#earlier-source-documents-found), 2026-10-23. The reported October 7 monster response is still missing.
 
-**Active version:** unknown. A retrieved assistant summary reports an October 7 output titled “Amadeus Tresendar, the Runebound Loup Garou”; its original full text and final adoption are unavailable.
+**Resume here** — [Search the original exchange](../../audit/recovery/2026-10-23-veteran-amadeus.md#useful-search-clues-from-summaries) for “Runebound Loup Garou” or “Stormstep Swipe”. Recover the whole block through the legendary actions and any amendments.
 
-**Recovered material:** six-page `finakechi_75829295.pdf` character sheet for Amadeus Tresendar (formerly Mikael Corrim), Fighter 8/Rogue 2, with Rune Knight features. This is source input, not the final monster block. Exact edition/campaign exceptions require verification.
+## What we have
 
-**Design constraints reported by retrieved conversation context:** hybrid form throughout; omit sheet weapons; combine the character's and Loup Garou's relevant abilities; emphasize Storm Rune; include a limited Dark Gift Lightning Bolt resource. These are summary-level evidence, not independently recovered final wording.
+The [six-page character sheet](https://drive.google.com/file/d/1YynLtXrvVLASXkEDkUL_eku3bcAyNf4T/view) describes Amadeus, formerly Mikael Corrim, as Fighter 8/Rogue 2 with Rune Knight features. The [older cheat sheet](assets/ASSET_INDEX.md#additional-historical-source) also describes the player character. Drive access is required.
 
-**Current question:** recover the complete ability/legendary-action amalgamation and confirm its final state. Do not invent missing numerical statistics or infer that listed sheet features were all imported unchanged.
+## What remains unverified
 
-**Warning:** the character sheet is not a monster release; no final monster mechanics or adoption were recovered.
+A retrieved summary describes a hybrid form, omitted sheet weapons, Storm Rune emphasis and limited Dark Gift Lightning Bolt use. The final traits, statistics, edition, encounter assumptions and approval are unverified. Leave them open under [C-010](../../audit/CONFLICT_REGISTER.md).
 
-**Next action:** recover the October 7 monster response or a saved stat block, compare it with the retained character sheet, then record exact mechanics and approval separately.
+[Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md)
 
-**Sources:** [current-design boundary](CURRENT_DESIGN.md), [asset index](assets/ASSET_INDEX.md), audit C-010 and [coverage notes](../../audit/ACCESS_AND_RECOVERY.md).
+[Overview](README.md) · [Recovery brief](CURRENT_DESIGN.md) · [All projects](../../PROJECT_INDEX.md) · [Resume work](../../PROJECT_STATUS.md)
 
-
-## Source recovery follow-up
-
-The [October 23 recovery attempt](../../audit/recovery/2026-10-23-veteran-amadeus.md) found and read a 2023 **Amadeus Cheat Sheet** in Drive. It is an earlier PC reference, not the missing monster block. Conversation retrieval yielded additional feature-name/search clues and a likely October 7 response time, but no complete original text or stable message link.
-
-**Next recovery step:** obtain the complete “Runebound Loup Garou” response and follow-up amendments from the originating chat. The older cheat sheet and retrieved summaries must not supply invented monster statistics.
-
-[Overview](README.md) · [Status](STATUS.md) · [Current design](CURRENT_DESIGN.md) · [Decisions](DECISIONS.md) · [History](HISTORY.md) · [Open questions](OPEN_QUESTIONS.md) · [Assets](assets/ASSET_INDEX.md) · [Project index](../../PROJECT_INDEX.md)
+Maintenance check · 2026-12-26
